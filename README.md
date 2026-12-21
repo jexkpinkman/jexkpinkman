@@ -20,7 +20,9 @@ Hey, I'm **Jexk**, a developer from Jakarta, Indonesia.
 
 I build web apps and tools with **Next.js**, React and Node.js, and I learn something new with every project. Most of what I make starts from one small, annoying problem and ends as something that just works.
 
-Still learning, still shipping. Take a look at my portfolio: **[jexkpinkman.qzz.io](https://jexkpinkman.qzz.io)**
+Still learning, still shipping. I'm **jexkpinkman**, also known as **jexkcode** — Creative Developer & Bot Builder from Jakarta, Indonesia, specializing in Telegram, Discord & WhatsApp bots, web tools, AI, and server automation.
+
+Portfolio: **[Jexk Pinkman (jexkpinkman) — jexkcode Portfolio](https://jexkpinkman.qzz.io)**
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
