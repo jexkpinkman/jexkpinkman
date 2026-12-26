@@ -8,7 +8,7 @@
 
 <br/><br/>
 
-<img src="https://jexk-cdn.vercel.app/AEuEQm.jpg" width="300" alt="Jexk Venom" />
+<img src="https://jexk-cdn.vercel.app/gKNdu4.gif" width="300" alt="Jexk Venom" />
 
 </div>
 
